@@ -6,17 +6,17 @@ This is a sketch of the Road Map.
 
 Milestones:
 - ~~Identify functions that are priority for re-generating spotlight models - (Warm up/Bonding)~~
-- Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - *[Weeks: 1, 2, 3]*
-- Re-rewrite Priority functions - [Weeks: 4, 5, 6] :
+- Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - **[Weeks: 1, 2, 3]**
+- Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
     - Entity Counts
     - Surface Form Counts
     - Pair Counts
     - Token Counts
-- Resolve DBPedia Identifiers (i.e: Resolve Redirects) - [Weeks: 7]
-- Re-rewrite additional non-priority functions - [Weeks: 8]
-- Update Scripts to generate Spotlight Models (Quickstarter, Dbpedia-Spotlight/bin) - [Weeks: 9]
-- SF discount(Better Automatisation [Optional]) [Weeks: 10, 11]
-- Generate new models for supported Languages - [Weeks: 12]
+- Resolve DBPedia Identifiers (i.e: Resolve Redirects) - **[Weeks: 7]**
+- Re-rewrite additional non-priority functions - **[Weeks: 8]**
+- Update Scripts to generate Spotlight Models (Quickstarter, Dbpedia-Spotlight/bin) - **[Weeks: 9]**
+- SF discount(Better Automatisation [Optional]) **[Weeks: 10, 11]**
+- Generate new models for supported Languages - **[Weeks: 12]**
 
 ----------
 
