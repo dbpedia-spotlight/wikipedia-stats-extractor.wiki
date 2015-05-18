@@ -18,7 +18,9 @@ Milestones:
 - SF discount(Better Automatisation [Optional]) [Weeks: 10, 11]
 - Generate new models for supported Languages - [Weeks: 12]
 
-# Le Weeks
+----------
+
+## Weeks
 
 - 1-week - May 25th-29th
 - 2-week - June 1st-5th
