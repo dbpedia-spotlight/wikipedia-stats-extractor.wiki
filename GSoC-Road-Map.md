@@ -6,7 +6,7 @@ This is a sketch of the Road Map.
 
 Milestones:
 - ~~Identify functions that are priority for re-generating spotlight models - (Warm up/Bonding)~~
-- Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - [Weeks: 1, 2, 3]
+- Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - *[Weeks: 1, 2, 3]*
 - Re-rewrite Priority functions - [Weeks: 4, 5, 6] :
     - Entity Counts
     - Surface Form Counts
