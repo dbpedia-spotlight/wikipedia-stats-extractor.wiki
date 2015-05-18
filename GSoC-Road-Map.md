@@ -5,7 +5,7 @@ This project is being done as part of GSoC 2015 by [Naveen Madhire](https://gith
 This is a sketch of the Road Map.
 
 Milestones:
-- ~~Identify functions that are priority for re-generating spotlight models - (Warm up/Bonding)~~
+- ~~Identify functions that are priority for re-generating spotlight models - **[Warm up/Bonding]**~~
 - Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - **[Weeks: 1, 2, 3]**
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
     - Entity Counts
