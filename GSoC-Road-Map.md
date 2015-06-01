@@ -6,7 +6,15 @@ This is a sketch of the Road Map.
 
 Milestones:
 - ~~Identify functions that are priority for re-generating spotlight models - **[Warm up/Bonding]**~~
+
 - Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - **[Weeks: 1, 2, 3]**
+Week 1 - 25th May to 29th May
+Modified the JSONpedia code to output paragraphs and links in the output file. This would be useful downstream for calculating token counts.
+
+Week 2 - 1st June to 5th June
+Implement JSONPedia code in Spark to convert the Wikipedia dump into a JSON format with one article per line.
+
+
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
     - Entity Counts
     - Surface Form Counts
