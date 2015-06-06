@@ -10,17 +10,17 @@ Milestones:
 
 - Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - **[Weeks: 1, 2, 3]**
 
-Week 1 - 25th May to 29th May
+**Week 1 - 25th May to 29th May**
 
 Modified and analyzed the JSON-wikipedia code to output paragraphs and links in the output file. This would be useful downstream for calculating token counts.
 
 
-Week 2 - 1st June to 5th June
-     
-     a. This week was about finding the right parser instead of relying on JSON-wikipedia for parsing the wiki dumps.
-     I've checked different Wiki Parsers like sweble, jsonpedia, json-wikipedia, cloud9
+**Week 2 - 1st June to 5th June**
 
-     Below is the comparison table which I've created after analyzing different wikipedia parsers.
+This week was about finding the right parser instead of relying on JSON-wikipedia for parsing the wiki dumps.
+I've checked different Wiki Parsers like sweble, jsonpedia, json-wikipedia, cloud9
+
+Below is the comparison table which I've created after analyzing different wikipedia parsers.
 
 | Parser|License|Format| Parsing Logic| Working with Spark| Clean Text| Other| Cons| MultiLanguage
 |-------|-------|-------|--------------|-------------------|-----------|------|-----|-------------- 
@@ -32,6 +32,10 @@ wtf_wikipedia|N|JSON|||||At a high level. Looks like it doesn't integrate well w
 
      
 
+**Week 3 - 8th June to 12th June**
+
+To Work on implementing the JSON-wikipedia logic by parsing the XML Dump as elements of Spark RDD.
+ 
 
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
     - Entity Counts
@@ -63,4 +67,3 @@ wtf_wikipedia|N|JSON|||||At a high level. Looks like it doesn't integrate well w
 - 13-week - August 17th-21st 
 - August 22nd - submit code
 - September 25th - Soft deadline
-
