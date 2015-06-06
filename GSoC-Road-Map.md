@@ -7,12 +7,30 @@ This is a sketch of the Road Map.
 Milestones:
 - ~~Identify functions that are priority for re-generating spotlight models - **[Warm up/Bonding]**~~
 
+
 - Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - **[Weeks: 1, 2, 3]**
+
 Week 1 - 25th May to 29th May
-Modified the JSONpedia code to output paragraphs and links in the output file. This would be useful downstream for calculating token counts.
+
+Modified and analyzed the JSON-wikipedia code to output paragraphs and links in the output file. This would be useful downstream for calculating token counts.
+
 
 Week 2 - 1st June to 5th June
-Implement JSONPedia code in Spark to convert the Wikipedia dump into a JSON format with one article per line.
+     
+     a. This week was about finding the right parser instead of relying on JSON-wikipedia for parsing the wiki dumps.
+     I've checked different Wiki Parsers like sweble, jsonpedia, json-wikipedia, cloud9
+
+     Below is the comparison table which I've created after analyzing different wikipedia parsers.
+
+| Parser|License|Format| Parsing Logic| Working with Spark| Clean Text| Other| Cons| MultiLanguage
+|-------|-------|-------|--------------|-------------------|-----------|------|-----|-------------- 
+JsonPedia|Y - Apache 2.0|JSON| JSON output can be readable in spark| Y| Uses| Jackson to convert to JSON| No start and end index of the links. Just the link information| It claims to handle all the languages.
+JsonWikipedia|N|JSON|Good parsing with templates|JSON output can be readable in spark|Need to add 1 more method to clean text|Uses GSON to convert to JSON||Few language already it supports. One has to create property files for using languages.
+Sweble|Y - Apache 2.0|AST, Plain Text||Yes|Y||May have to write some custom code to convert the AST to Plain text|Yes
+Cloud9|Y - Apache 2.0|Plain Text|This one has a good parsing logic for getting the plain text from the wikitext	|May work with Spark|Y||We have to add few functions to get the real paragrapgh from the wikitext and the links associated.|Looks like only forArabic,Chinease,Czech,German,Spanish,Swedish,Turkish
+wtf_wikipedia|N|JSON|||||At a high level. Looks like it doesn't integrate well with others.|N
+
+     
 
 
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
