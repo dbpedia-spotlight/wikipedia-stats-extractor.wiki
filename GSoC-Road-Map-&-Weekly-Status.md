@@ -10,12 +10,14 @@ Milestones:
 
 - Find/Fix a wikipedia dump parser (...Jsonpedia, Cloud9, Bliki..) - **[Weeks: 1, 2, 3]**
 
-**Week 1 - 25th May to 29th May**
+### **Week 1 - 25th May to 29th May**
+
 
 Modified and analyzed the JSON-wikipedia code to output paragraphs and links in the output file. This would be useful downstream for calculating token counts.
 
 
-**Week 2 - 1st June to 5th June**
+### **Week 2 - 1st June to 5th June**
+
 
 This week was about finding the right parser instead of relying on JSON-wikipedia for parsing the wiki dumps.
 I've checked different Wiki Parsers like sweble, jsonpedia, json-wikipedia, cloud9
@@ -32,10 +34,24 @@ wtf_wikipedia|N|JSON|||||At a high level. Looks like it doesn't integrate well w
 
      
 
-**Week 3 - 8th June to 12th June**
+### **Week 3 - 8th June to 12th June**
+
 
 To Work on implementing the JSON-wikipedia logic by parsing the XML Dump as elements of Spark RDD.
- 
+
+**Day 1**
+
+Modified the JSON - wikipedia to remove the boiler plate templates from the wiki - text.
+        [Json Wikipedia Code] (https://github.com/naveenmadhire/json-wikipedia-dbspotlight). 
+
+Created a wikiparser.scala program to parse the XML dump and create JSON format individual articles as elements of Spark RDD
+[Wikipedia Extractor Code] (https://github.com/naveenmadhire/wikipedia-stats-extractor)
+
+
+
+
+
+
 
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
     - Entity Counts
