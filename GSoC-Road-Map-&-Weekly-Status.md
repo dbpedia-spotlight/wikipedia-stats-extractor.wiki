@@ -39,14 +39,22 @@ wtf_wikipedia|N|JSON|||||At a high level. Looks like it doesn't integrate well w
 
 To Work on implementing the JSON-wikipedia logic by parsing the XML Dump as elements of Spark RDD.
 
-**Day 1**
+**Plan & Progress**
 
 Modified the JSON - wikipedia to remove the boiler plate templates from the wiki - text.
         [Json Wikipedia Code] (https://github.com/naveenmadhire/json-wikipedia-dbspotlight). 
 
 Created a wikiparser.scala program to parse the XML dump and create JSON format individual articles as elements of Spark RDD
+
 [Wikipedia Extractor Code] (https://github.com/naveenmadhire/wikipedia-stats-extractor)
 
+
+Json output of Json-wikipedia has few Unicode characters. For example "\u0027". Need to convert the unicode characters to regular text after the parsing in Scala.
+
+
+Need to modify Json-wikipedia to parse any wikipedia language text. Parsing should be language independent.
+
+Fix parsing issues with Json-wikipedia.
 
 
 
