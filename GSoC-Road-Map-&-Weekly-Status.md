@@ -52,10 +52,17 @@ Created a wikiparser.scala program to parse the XML dump and create JSON format 
 Json output of Json-wikipedia has few Unicode characters. For example "\u0027". Need to convert the unicode characters to regular text after the parsing in Scala.
 
 
-Modify Json-wikipedia to parse any wikipedia language text. Parsing should be language independent.
+Made changes to Json-wikipedia to fetch the redirect information from class instead of individual language independent property files. 
 
+Currently working on fetching the category links information from class instead of property files.
+
+**Task Moved to next week**
 Fix parsing issues with Json-wikipedia.
 
+
+
+### **Week 4 - 15th June to 19th June**
+Parsing issues with Json-wikipedia.
 Implement using dataframes for reading the parsed RDDs to calculate the various counts later on.
 
 
