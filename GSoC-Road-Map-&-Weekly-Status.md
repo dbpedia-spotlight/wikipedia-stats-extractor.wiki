@@ -68,11 +68,13 @@ During the course of last 3 weeks, the main learning was to understand the wiki 
 
 Parsing issues with Json-wikipedia. Writing test cases for testing the parsing logic. I will use the small wiki dataset for testing and verifying the whole parsing logic.
  
+
+
+
+### **Week 5 -  June 22nd to 26th June**
+
+Fixed most of the parsing issues with the Json-wikipedia code.
 Implement using dataframes for reading the parsed RDDs to calculate the various counts later on.
-
-
-
-
 
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
     - Entity Counts
