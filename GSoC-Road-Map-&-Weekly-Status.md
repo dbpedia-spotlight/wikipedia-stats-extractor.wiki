@@ -76,6 +76,9 @@ Parsing issues with Json-wikipedia. Writing test cases for testing the parsing l
 Fixed most of the parsing issues with the Json-wikipedia code.
 Implement using dataframes for reading the parsed RDDs to calculate the various counts later on.
 
+
+Completed the URI counts.
+
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
     - Entity Counts
     - Surface Form Counts
