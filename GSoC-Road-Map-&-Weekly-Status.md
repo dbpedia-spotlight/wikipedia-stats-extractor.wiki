@@ -76,8 +76,22 @@ Parsing issues with Json-wikipedia. Writing test cases for testing the parsing l
 Fixed most of the parsing issues with the Json-wikipedia code.
 Implement using dataframes for reading the parsed RDDs to calculate the various counts later on.
 
+Progress
 
-Completed the URI counts.
+This week I've worked on fixing the json-wikipedia parsing issues
+1. Removed the reference tags from the article text
+2. Fixed language identifiers
+
+URI Counts logic has been implemented in Scala and Spark
+[Here](https://github.com/naveenmadhire/wikipedia-stats-extractor/blob/master/src/main/scala/org/dbpedia/spotlight/WikipediaParser.scala)
+
+
+### **Week 6 -  June 29th to 3rd July**
+
+I will spend this week working on testing using a little bigger Wiki dump.
+And start working on Surface form counts
+
+
 
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
     - Entity Counts
