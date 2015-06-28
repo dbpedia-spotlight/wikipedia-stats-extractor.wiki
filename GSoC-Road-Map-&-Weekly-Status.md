@@ -85,12 +85,15 @@ This week I've worked on fixing the json-wikipedia parsing issues
 URI Counts logic has been implemented in Scala and Spark
 [Here](https://github.com/naveenmadhire/wikipedia-stats-extractor/blob/master/src/main/scala/org/dbpedia/spotlight/WikipediaParser.scala)
 
-****Challenges and Learning
+**Challenges and Learning**
+1. Implementation using Scala and Spark
+2. Few errors faced during testing and was able to overcome most of the issues.
+
 
 ### **Week 6 -  June 29th to 3rd July**
 
 I will spend this week working on testing using a little bigger Wiki dump.
-And start working on Surface form counts
+And start working on Surface form counts. I will also write a report at the end of the week for Mid-term review.
 
 
 
