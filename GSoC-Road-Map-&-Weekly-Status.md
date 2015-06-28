@@ -85,7 +85,7 @@ This week I've worked on fixing the json-wikipedia parsing issues
 URI Counts logic has been implemented in Scala and Spark
 [Here](https://github.com/naveenmadhire/wikipedia-stats-extractor/blob/master/src/main/scala/org/dbpedia/spotlight/WikipediaParser.scala)
 
-# Challenges and Learning
+****Challenges and Learning
 
 ### **Week 6 -  June 29th to 3rd July**
 
