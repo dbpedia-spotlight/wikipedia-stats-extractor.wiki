@@ -26,4 +26,15 @@ I made below changes to json-wikipedia to be suitable for use in extraction of l
 
 _Various Counts Changes_
 
-Implementing URI Counts was 
+I made the code changes for implementing the logic for URI counts using Apache Spark and Scala.
+
+* Apache Spark Version 1.3.1 is being used for calculating various counts. Each individual article parsed into JSON format will be stored as an element of RDD. I used dataframes to parse the JSON element and read only the relevant items. Example below
+
+`    //Read the Wikipedia XML Dump and store each page in JSON format as an element of RDD`
+    `val pageRDDs = readFile(inputWikiDump,sc)`
+
+    `//Initializing SqlContext for Use in Operating on DataFrames`
+    `val sqlContext = new SQLContext(sc)`
+
+    `//Create Initial DataFrame by Parsing using JSONRDD.`
+    `val dfWikiRDD = sqlContext.jsonRDD(pageRDDs)`
