@@ -2,6 +2,7 @@
 This project is the whole rewrite of [PigNlproc](https://github.com/dbpedia-spotlight/pignlproc). PigNlproc parses the wikipedia dump and creates uri counts, surface form counts, token counts which would then be used in DBPedia -spotlight for creating models. Hence this project is useful in terms of different language models created.
 
 **GSOC Plan**
+
 This project has two main important moduels
 1. Parsing the raw WikiPedia dump.
 2. Creating the respective counts out of WikiPedia text.
