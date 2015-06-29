@@ -30,11 +30,24 @@ I made the code changes for implementing the logic for URI counts using Apache S
 
 * Apache Spark Version 1.3.1 is being used for calculating various counts. Each individual article parsed into JSON format will be stored as an element of RDD. I used dataframes to parse the JSON element and read only the relevant items. Example below
 
-`    //Read the Wikipedia XML Dump and store each page in JSON format as an element of RDD`
+
     `val pageRDDs = readFile(inputWikiDump,sc)`
 
-    `//Initializing SqlContext for Use in Operating on DataFrames`
     `val sqlContext = new SQLContext(sc)`
 
-    `//Create Initial DataFrame by Parsing using JSONRDD.`
     `val dfWikiRDD = sqlContext.jsonRDD(pageRDDs)`
+
+
+* Detailed Parsing logic and URI counts logic is present [here](https://github.com/naveenmadhire/wikipedia-stats-extractor/blob/master/src/main/scala/org/dbpedia/spotlight/WikipediaParser.scala).
+
+
+
+**Source Code to be Delievered**
+
+Json-WikiPedia [Repo](https://github.com/naveenmadhire/json-wikipedia-dbspotlight)
+Wikipedia-stats-extractor [Repo](https://github.com/naveenmadhire/wikipedia-stats-extractor)
+
+
+
+**Challenges so far**
+* Understanding the Wikiformat
