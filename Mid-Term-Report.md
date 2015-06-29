@@ -10,4 +10,12 @@ This project has two main important moduels
 After thorough analysis of different wiki parsers like JWPL,Jsonpedia,JsonWikipedia,Cloud9,wtf_wikipedia. [Jsonwikipedia](https://github.com/diegoceccarelli/json-wikipedia) seemed to be a good fit for parsing the each wikiarticle from raw wikipedia dump into JSON. The obtained JSON with the help of Apache Spark framework can be used for calculating the counts.
 
 I made below changes to json-wikipedia to be suitable for use in extraction of links, paragraph text and other details to be useful for calculating the counts downstream
-* adsfasdf
+* Added the Start and End span of the links identified in the wiki text during parsing
+* Removed the logic for parsing External links
+* Added a new ParagrapghLinks element in the Json output which will have the Paragraph text and all the links(with start and end spans) associated with the paragraph
+* Added logic to output clean wiki article text.
+* Added logic for parsing the [Redirects](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/it/cnr/isti/hpc/wikipedia/parser/Locale.java#L66)
+* Removed unwanted and unused fields from the JSON Output.
+* Added the logic to remove the Templates [TEMPLATE] elements from the paragraph text and article text.
+* Added the logic to remove reference tags from the article text <ref> </ref>. The logic is [here](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/org/dbpedia/spotlight/mediawiki/ModularParser.java#L934)
+* 
