@@ -47,11 +47,12 @@ I made the code changes for implementing the logic for URI counts using Apache S
 
 **Source Code to be Delievered**
 
-Json-WikiPedia [Repo](https://github.com/naveenmadhire/json-wikipedia-dbspotlight)
-Wikipedia-stats-extractor [Repo](https://github.com/naveenmadhire/wikipedia-stats-extractor)
+* Json-WikiPedia [**Repo**](https://github.com/naveenmadhire/json-wikipedia-dbspotlight)
+* Wikipedia-stats-extractor [**Repo**](https://github.com/naveenmadhire/wikipedia-stats-extractor)
 
 **Where I am at Mid-Term**
-I am done with WikiPedia dump parsing.
+
+I am done with WikiPedia dump parsing into JSON format and URI counts implementation in Spark.
 
 
 **What to do in rest of GSOC**
@@ -59,6 +60,7 @@ I am done with WikiPedia dump parsing.
 
 Below is the high level plan to follow for rest of the Summer. 
 
+* Adding test cases for Counts in Spark with Sample wikipedia xml.
 * Working on various counts which were used in PigNlproc.
 
         Surface Form Counts
