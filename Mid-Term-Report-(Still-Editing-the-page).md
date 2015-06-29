@@ -19,7 +19,7 @@ I made below changes to json-wikipedia to be suitable for use in extraction of l
 * Added logic for parsing the [Redirects](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/it/cnr/isti/hpc/wikipedia/parser/Locale.java#L66)
 * Removed unwanted and unused fields from the JSON Output.
 * Added the logic to remove the Templates [TEMPLATE] elements from the paragraph text and article text.
-* Added the logic to remove reference tags from the article text <ref> </ref>. The logic is [here](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/org/dbpedia/spotlight/mediawiki/ModularParser.java#L934)
+* Added the logic to remove reference tags from the article text like **"<ref>"**. The logic is [here](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/org/dbpedia/spotlight/mediawiki/ModularParser.java#L934)
 * Added additional language modifiers which were identified during testing.[Logic](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/org/dbpedia/spotlight/mediawiki/MediaWikiParserFactory.java#l204)
 * Test case for Link extraction.[Here](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/test/java/org/dbpedia/spotlight/parsertest/WikiParserTest.java)
 
