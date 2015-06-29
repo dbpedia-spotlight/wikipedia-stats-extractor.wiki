@@ -22,6 +22,9 @@ I made below changes to json-wikipedia to be suitable for use in extraction of l
 * Added the logic to remove reference tags from the article text like **"<ref>"**. The logic is [here](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/org/dbpedia/spotlight/mediawiki/ModularParser.java#L934)
 * Added additional language modifiers which were identified during testing.[Logic](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/org/dbpedia/spotlight/mediawiki/MediaWikiParserFactory.java#l204)
 * Test case for Link extraction.[Here](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/test/java/org/dbpedia/spotlight/parsertest/WikiParserTest.java)
+* #TODO Add Article Schema Link here
+* #TODO Add few examples
+
 
 
 _Various Counts Changes_
@@ -47,7 +50,32 @@ I made the code changes for implementing the logic for URI counts using Apache S
 Json-WikiPedia [Repo](https://github.com/naveenmadhire/json-wikipedia-dbspotlight)
 Wikipedia-stats-extractor [Repo](https://github.com/naveenmadhire/wikipedia-stats-extractor)
 
+**Where I am at Mid-Term**
+I am done with WikiPedia dump parsing.
+
+
+**What to do in rest of GSOC**
+
+
+Below is the high level plan to follow for rest of the Summer. 
+
+* Working on various counts which were used in PigNlproc.
+
+        Surface Form Counts
+
+        Pair Counts
+
+        Token Counts
+* Testing parsing and counts for languages other than English
+* Resolve DBPedia Identifiers (i.e: Resolve Redirects)
+* Re-rewrite additional non-priority functions
+* Update Scripts to generate Spotlight Models (Quickstarter, Dbpedia-Spotlight/bin)
+* SF discount(Better Automatisation [Optional])
+* Generate new models for supported Languages
+
 
 
 **Challenges so far**
-* Understanding the Wikiformat
+* Understanding the various terminologies used in the Wikipedia format.
+* Transitioning from Java to Scala was tedious at the beginning. However, with little practice and concepts present in Twitter scala [Link](https://twitter.github.io/scala_school/) helped me in the transition. 
+
