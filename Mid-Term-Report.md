@@ -14,16 +14,43 @@ _JSON-WikiPedia Changes_
 I made below changes to json-wikipedia to be suitable for use in extraction of links, paragraph text and other details to be useful for calculating the counts downstream
 * Added the Start and End span of the links identified in the wiki text during parsing
 * Removed the logic for parsing External links
-* Added a new ParagrapghLinks element in the Json output which will have the Paragraph text and all the links(with start and end spans) associated with the paragraph
-* Added logic to output clean wiki article text.
+* Added a new ParagrapghLinks element in the Json output which will have the Paragraph text and all the links(with start and end spans) associated with the paragraph. [Example](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/test/resources/Json-Output#l1766)
+* Added logic to output clean wiki article text. [Example](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/test/resources/Json-Output)
 * Added logic for parsing the [Redirects](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/it/cnr/isti/hpc/wikipedia/parser/Locale.java#L66)
 * Removed unwanted and unused fields from the JSON Output.
 * Added the logic to remove the Templates [TEMPLATE] elements from the paragraph text and article text.
 * Added the logic to remove reference tags from the article text like **"<ref>"**. The logic is [here](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/org/dbpedia/spotlight/mediawiki/ModularParser.java#L934)
 * Added additional language modifiers which were identified during testing.[Logic](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/main/java/org/dbpedia/spotlight/mediawiki/MediaWikiParserFactory.java#l204)
 * Test case for Link extraction.[Here](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/test/java/org/dbpedia/spotlight/parsertest/WikiParserTest.java)
-* #TODO Add Article Schema Link here
-* #TODO Add few examples
+* Schema of the Output JSON
+
+```
+ |-- integerNamespace: long (nullable = true)
+ |-- lang: string (nullable = true)
+ |-- links: array (nullable = true)
+ |    |-- element: struct (containsNull = true)
+ |    |    |-- description: string (nullable = true)
+ |    |    |-- end: long (nullable = true)
+ |    |    |-- id: string (nullable = true)
+ |    |    |-- start: long (nullable = true)
+ |-- namespace: string (nullable = true)
+ |-- paragraphsLink: array (nullable = true)
+ |    |-- element: struct (containsNull = true)
+ |    |    |-- links: array (nullable = true)
+ |    |    |    |-- element: struct (containsNull = true)
+ |    |    |    |    |-- description: string (nullable = true)
+ |    |    |    |    |-- end: long (nullable = true)
+ |    |    |    |    |-- id: string (nullable = true)
+ |    |    |    |    |-- start: long (nullable = true)
+ |    |    |-- paraText: string (nullable = true)
+ |-- redirect: string (nullable = true)
+ |-- title: string (nullable = true)
+ |-- type: string (nullable = true)
+ |-- wid: long (nullable = true)
+ |-- wikiText: string (nullable = true)
+ |-- wikiTitle: string (nullable = true)
+```
+* Sample JSON [Output](https://github.com/naveenmadhire/json-wikipedia-dbspotlight/blob/master/src/test/resources/Json-Output)
 
 
 
@@ -80,4 +107,3 @@ Below is the high level plan to follow for rest of the Summer.
 **Challenges so far**
 * Understanding the various terminologies used in the Wikipedia format.
 * Transitioning from Java to Scala was tedious at the beginning. However, with little practice and concepts present in Twitter scala [Link](https://twitter.github.io/scala_school/) helped me in the transition. 
-
