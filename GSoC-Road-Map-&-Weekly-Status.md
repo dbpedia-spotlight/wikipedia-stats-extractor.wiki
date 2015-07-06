@@ -92,9 +92,18 @@ URI Counts logic has been implemented in Scala and Spark
 
 ### **Week 6 -  June 29th to 3rd July**
 
-I will spend this week working on testing using a little bigger Wiki dump.
-And start working on Surface form counts. I will also write a report at the end of the week for Mid-term review.
+I worked on testing FSA Spotter in Spotlight. I started working on Surface form counts this week. 
+Most of the coding is complete for surface counts. 
+Faced few issues with akka/scala version across Spark and spotlight, which were resolved by changing the version and building the jar.
 
+
+
+### **Week 7 -  June 5th July to 10th July**
+
+This week my task is to complete the coding and testing of Entity , surface form and pair counts and start working on Token Counts to be in line with the plan to complete the project with in the GSoC timeframe.
+
+
+Tentative Plan laid out before GSoC start
 
 
 - Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
@@ -110,20 +119,3 @@ And start working on Surface form counts. I will also write a report at the end 
 
 ----------
 
-## Weeks
-
-- 1-week - May 25th-29th
-- 2-week - June 1st-5th
-- 3-week - June 8th-12th
-- 4-week - June 15th-19th
-- 5-week - June 22nd-26th
-- 6-week - June 29-July 3rd
-- 7-week - July 6th-10th
-- 8-week - July 13th-17th
-- 9-week - July 20th-24th
-- 10-week - July 27th-31th
-- 11-week - August 3rd-7th
-- 12-week - August 10th-14th
-- 13-week - August 17th-21st 
-- August 22nd - submit code
-- September 25th - Soft deadline
