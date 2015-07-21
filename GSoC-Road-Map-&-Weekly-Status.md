@@ -102,6 +102,14 @@ Faced few issues with akka/scala version across Spark and spotlight, which were 
 
 This week my task is to complete the coding and testing of Entity , surface form and pair counts and start working on Token Counts to be in line with the plan to complete the project with in the GSoC timeframe.
 
+### **Week 8 -  June 13th July to 17th July**
+
+Completed Token Counts and redirects implementation. Tested with the small set of wikidump.
+
+### **Week 9 -  June 20th July to 24th July**
+
+This week task is to test the Various counts generated from the big dataset. I am planning to test 500 MB wikidump dataset and generate counts. Encountered few OOM issues during testing. Trying to adjust few configuration  parameters for generating the counts on the large dataset.
+
 
 Tentative Plan laid out before GSoC start
 
