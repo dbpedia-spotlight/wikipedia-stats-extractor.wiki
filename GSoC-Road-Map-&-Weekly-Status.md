@@ -98,28 +98,31 @@ Faced few issues with akka/scala version across Spark and spotlight, which were 
 
 
 
-### **Week 7 -  June 5th July to 10th July**
+### **Week 7 -  5th July to 10th July**
 
 This week my task is to complete the coding and testing of Entity , surface form and pair counts and start working on Token Counts to be in line with the plan to complete the project with in the GSoC timeframe.
 
-### **Week 8 -  June 13th July to 17th July**
+### **Week 8 -  13th July to 17th July**
 
 Completed Token Counts and redirects implementation. Tested with the small set of wikidump.
 
-### **Week 9 -  June 20th July to 24th July**
+### **Week 9 -  20th July to 24th July**
 
 This week task is to test the Various counts generated from the big dataset. I am planning to test 500 MB wikidump dataset and generate counts. Encountered few OOM issues during testing. Trying to adjust few configuration  parameters for generating the counts on the large dataset.
 
+### **Week 10 -  27th July to 31st July**
+Completed the coding and testing of all the wikipedia counts. Tested on a 500 MB wikipedia dump.
 
-Tentative Plan laid out before GSoC start
+
+### **Week 11 -  3rd Aug to 8th Aug**
+1. Tentative plan for this week is to complete the Raw Wiki text generation with entities being replaced by DBPedia URLs.
+
+2. Write test cases for different scenarios
+
+3. Run the whole wikipedia dump with the latest code.
 
 
-- Re-rewrite Priority functions - **[Weeks: 4, 5, 6]** :
-    - Entity Counts
-    - Surface Form Counts
-    - Pair Counts
-    - Token Counts
-- Resolve DBPedia Identifiers (i.e: Resolve Redirects) - **[Weeks: 7]**
+
 - Re-rewrite additional non-priority functions - **[Weeks: 8]**
 - Update Scripts to generate Spotlight Models (Quickstarter, Dbpedia-Spotlight/bin) - **[Weeks: 9]**
 - SF discount(Better Automatisation [Optional]) **[Weeks: 10, 11]**
