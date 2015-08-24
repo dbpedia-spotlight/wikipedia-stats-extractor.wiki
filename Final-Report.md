@@ -1,7 +1,7 @@
 ### Re-modelling PigNlproc Project - Final Report for GSoC 2015
 This project is the whole rewrite of [PigNlproc](https://github.com/dbpedia-spotlight/pignlproc). PigNlproc parses the wikipedia dump and creates uri counts, surface form counts, token counts which would then be used in DBPedia -spotlight for creating models. Hence this project is useful in terms of different language models created.
 
-Below are the high level things covered as part of this project
+Below are the high level activities covered as part of this project during GSoC 2015,
 
 1. Various wikiStats counts - UriCounts, SfTotalCounts, PairCounts and TokenCounts.
 2. Links replaced by DBPedia URIs in the whole raw wiki text.
