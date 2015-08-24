@@ -14,3 +14,9 @@ https://github.com/naveenmadhire/dbpedia-spotlight/tree/feature/scala-2.10
 https://github.com/naveenmadhire/wikipedia-stats-extractor
 
 https://github.com/naveenmadhire/json-wikipedia-dbspotlight
+
+
+####Known Issues or Logic to be modified
+There are few existing issues which can be addressed,
+
+[Issues](https://github.com/dbpedia-spotlight/wikipedia-stats-extractor/issues)
